@@ -1,23 +1,3 @@
-# Build beyond your headcount.
+I’m Yann, founder of Hyperdrift. In 25 years of building, I’ve seen good ideas, including some of my own, never reach the people they could help. That’s why I built Traction, one of the apps we run on Hyperdrift OS.
 
-I'm Yann, founder of **Hyperdrift**. I build products and help other founders put AI to work through **Orchestra**.
-
-You've found demand. I bring the engineering to help you act on it: give your team time back, or let customers use your product from their AI assistant. We start with one workflow and agree what would make the work worthwhile.
-
-**[Tell me what you want to make possible →](https://orchestra.hyperdrift.io/?utm_source=github&utm_medium=profile&utm_campaign=earned_discovery&utm_content=readme_enquiry#contact)**
-
-## See the work
-
-**[NextRole · Bring your product into the conversation](https://orchestra.hyperdrift.io/work?utm_source=github&utm_medium=profile&utm_campaign=earned_discovery&utm_content=readme_nextrole#work-nextrole)**
-
-Career tools people can use on the web or call from a compatible AI assistant through MCP. Inspect a real tool response using a fictional CV and role, or connect it yourself.
-
-**[Helm · Give agents a job with clear limits](https://orchestra.hyperdrift.io/work?utm_source=github&utm_medium=profile&utm_campaign=earned_discovery&utm_content=readme_helm#work-helm)**
-
-Watch agents diagnose and recover a service in a recorded sandbox demonstration. The boundaries and results are there to inspect.
-
-## Try what we're building
-
-Hyperdrift is where I put these ideas to work in our own products. Tailor a CV to your next role, or find a daily nudge towards a simpler life with GreenLife.
-
-[Explore Hyperdrift's apps →](https://hyperdrift.io/?utm_source=github&utm_medium=profile&utm_campaign=earned_discovery&utm_content=readme_apps#showcase) · [Read the engineering notes](https://orchestra.hyperdrift.io/articles?utm_source=github&utm_medium=profile&utm_campaign=earned_discovery&utm_content=readme_notes)
+I think AI has opened a short window for small teams. With Traction, a founder can find potential customers, see why their app might help each one and decide who to approach. I want to work closely with a few other founders while that window is open, helping each other get our apps into people’s hands and learning from what comes back. [Why I’m building Traction](https://hyperdrift.io/traction#why)
